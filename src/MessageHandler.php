@@ -8,7 +8,7 @@ class MessageHandler implements MessageHandlerInterface
 {
     public function handleMessage(string $msg): string
     {
-        print("received: " . $msg . PHP_EOL);
+        print(date('c') . " :: received: '" . $msg . "'" . PHP_EOL);
         return "ok";
     }
 }

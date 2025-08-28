@@ -28,8 +28,8 @@ if ($client->connect() === false) {
 }
 
 $client->sendMessage($message);
-print("sendMessage complete, waiting for receiveMessage" . PHP_EOL);
+print(date('c') . " :: sendMessage complete, waiting for receiveMessage" . PHP_EOL);
 $response = $client->receiveMessage();
-print("receiveMessage says: " . $response . PHP_EOL);
+print(date('c') . " :: receiveMessage got: " . $response . PHP_EOL);
 
 $client->disconnect();
