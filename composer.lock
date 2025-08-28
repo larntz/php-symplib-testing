@@ -1,0 +1,117 @@
+{
+    "_readme": [
+        "This file locks the dependencies of your project to a known state",
+        "Read more about it at https://getcomposer.org/doc/01-basic-usage.md#installing-dependencies",
+        "This file is @generated automatically"
+    ],
+    "content-hash": "796643240ddea8358ba97c9c59871a78",
+    "packages": [
+        {
+            "name": "simple-ipc/php-symplib",
+            "version": "v1.0.1",
+            "source": {
+                "type": "git",
+                "url": "https://github.com/vrza/php-symplib.git",
+                "reference": "c94cdc4de6c49f7ddf4e010e086c0f10a476329a"
+            },
+            "dist": {
+                "type": "zip",
+                "url": "https://api.github.com/repos/vrza/php-symplib/zipball/c94cdc4de6c49f7ddf4e010e086c0f10a476329a",
+                "reference": "c94cdc4de6c49f7ddf4e010e086c0f10a476329a",
+                "shasum": ""
+            },
+            "require": {
+                "ext-sockets": "*",
+                "php": ">=7.1"
+            },
+            "type": "library",
+            "autoload": {
+                "psr-4": {
+                    "SimpleIPC\\SyMPLib\\": [
+                        "src/address/",
+                        "src/binder/",
+                        "src/"
+                    ],
+                    "SimpleIPC\\SyMPLib\\Test\\": "test/"
+                }
+            },
+            "notification-url": "https://packagist.org/downloads/",
+            "license": [
+                "BSD-3-Clause"
+            ],
+            "authors": [
+                {
+                    "name": "Vladimir Vrzić",
+                    "email": "vvrzic@gmail.com"
+                }
+            ],
+            "description": "Synchronous Message Passing Framework for PHP",
+            "keywords": [
+                "ipc",
+                "sockets"
+            ],
+            "support": {
+                "issues": "https://github.com/vrza/php-symplib/issues",
+                "source": "https://github.com/vrza/php-symplib/tree/v1.0.1"
+            },
+            "time": "2024-08-03T14:02:13+00:00"
+        },
+        {
+            "name": "vrza/simplogger",
+            "version": "v1.0.0",
+            "source": {
+                "type": "git",
+                "url": "https://github.com/vrza/simplogger.git",
+                "reference": "23223acd79c7cc7169d6e0ef596afb7b168b3520"
+            },
+            "dist": {
+                "type": "zip",
+                "url": "https://api.github.com/repos/vrza/simplogger/zipball/23223acd79c7cc7169d6e0ef596afb7b168b3520",
+                "reference": "23223acd79c7cc7169d6e0ef596afb7b168b3520",
+                "shasum": ""
+            },
+            "require": {
+                "ext-sockets": "*",
+                "php": ">=7.1"
+            },
+            "type": "library",
+            "autoload": {
+                "psr-4": {
+                    "VladimirVrzic\\Simplogger\\": "src/"
+                }
+            },
+            "notification-url": "https://packagist.org/downloads/",
+            "license": [
+                "Apache-2.0"
+            ],
+            "authors": [
+                {
+                    "name": "Vladimir Vrzić",
+                    "email": "vvrzic@gmail.com",
+                    "homepage": "https://github.com/vrza/",
+                    "role": "Developer"
+                }
+            ],
+            "description": "Lightweight PHP logging library",
+            "homepage": "https://github.com/vrza/simplogger/",
+            "keywords": [
+                "log",
+                "logging"
+            ],
+            "support": {
+                "issues": "https://github.com/vrza/simplogger/issues",
+                "source": "https://github.com/vrza/simplogger/tree/v1.0.0"
+            },
+            "time": "2024-02-21T14:45:48+00:00"
+        }
+    ],
+    "packages-dev": [],
+    "aliases": [],
+    "minimum-stability": "stable",
+    "stability-flags": {},
+    "prefer-stable": false,
+    "prefer-lowest": false,
+    "platform": {},
+    "platform-dev": {},
+    "plugin-api-version": "2.6.0"
+}

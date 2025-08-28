@@ -1,0 +1,21 @@
+{
+    "name": "larntz/socket-experiment",
+    "description": "Just checking into some socket things.",
+    "type": "project",
+    "require": {
+        "simple-ipc/php-symplib": "^1.0",
+        "vrza/simplogger": "^1.0"
+    },
+    "license": "mit",
+    "autoload": {
+        "psr-4": {
+            "Larntz\\SocketExperiment\\": "src/"
+        }
+    },
+    "authors": [
+        {
+            "name": "Luke Arntz",
+            "email": "larntz@cordial.com"
+        }
+    ]
+}
